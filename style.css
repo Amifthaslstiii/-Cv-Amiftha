@@ -1,0 +1,537 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:
+linear-gradient(
+135deg,
+#0f172a,
+#1e293b,
+#334155
+);
+
+color:white;
+min-height:100vh;
+overflow-x:hidden;
+
+}
+
+/* ==========================
+PARTICLE BACKGROUND
+========================== */
+
+#particles{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* ==========================
+HERO
+========================== */
+
+.hero{
+margin-bottom:40px;
+}
+
+.badge-custom{
+background:rgba(255,255,255,.15);
+padding:10px 18px;
+border-radius:50px;
+backdrop-filter:blur(10px);
+font-size:.9rem;
+}
+
+.hero h1{
+font-size:3rem;
+font-weight:700;
+}
+
+.hero h3{
+color:#38bdf8;
+margin-top:10px;
+}
+
+.hero-desc{
+margin-top:20px;
+font-size:1.05rem;
+opacity:.9;
+}
+
+/* ==========================
+GLASS CARD
+========================== */
+
+.glass-card{
+
+background:
+rgba(255,255,255,.08);
+
+backdrop-filter:
+blur(15px);
+
+border:
+1px solid rgba(255,255,255,.15);
+
+border-radius:25px;
+
+padding:30px;
+
+margin-bottom:30px;
+
+transition:.4s;
+
+}
+
+.glass-card:hover{
+
+transform:
+translateY(-8px);
+
+box-shadow:
+0 15px 40px rgba(0,0,0,.3);
+
+}
+
+.glass-card h2{
+
+margin-bottom:20px;
+color:#38bdf8;
+
+}
+
+/* ==========================
+FOTO
+========================== */
+
+.photo-card{
+
+position:relative;
+
+display:inline-block;
+
+perspective:1000px;
+
+}
+
+.profile-img{
+
+width:280px;
+
+border-radius:25px;
+
+border:4px solid white;
+
+transition:.2s;
+
+box-shadow:
+0 20px 40px rgba(0,0,0,.4);
+
+}
+
+.photo-glow{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+border-radius:25px;
+
+background:
+radial-gradient(
+    circle,
+    rgba(56,189,248,.6),
+    transparent
+);
+
+filter:blur(40px);
+
+z-index:-1;
+
+}
+
+/* ==========================
+CONTACT
+========================== */
+
+.contact-box{
+
+background:
+rgba(255,255,255,.08);
+
+padding:20px;
+
+border-radius:20px;
+
+text-align:center;
+
+transition:.3s;
+
+height:100%;
+
+}
+
+.contact-box:hover{
+
+background:
+rgba(56,189,248,.2);
+
+transform:
+translateY(-5px);
+
+}
+
+.contact-box p{
+
+margin-top:10px;
+
+font-size:.9rem;
+
+opacity:.8;
+
+}
+
+/* ==========================
+TIMELINE
+========================== */
+
+.timeline{
+
+border-left:
+3px solid #38bdf8;
+
+padding-left:25px;
+
+}
+
+.timeline-item{
+
+margin-bottom:25px;
+
+}
+
+.timeline-item h5{
+
+margin-bottom:5px;
+
+}
+
+/* ==========================
+PROJECT
+========================== */
+
+.project-card{
+
+background:
+rgba(255,255,255,.08);
+
+border-radius:20px;
+
+padding:25px;
+
+height:100%;
+
+transition:.3s;
+
+}
+
+.project-card:hover{
+
+transform:
+translateY(-10px);
+
+background:
+rgba(56,189,248,.15);
+
+}
+
+.project-card h4{
+
+color:#38bdf8;
+
+}
+
+/* ==========================
+SKILL
+========================== */
+
+.skill-box span{
+
+display:block;
+
+margin-bottom:8px;
+
+margin-top:15px;
+
+}
+
+.skill-bar{
+
+width:100%;
+
+height:22px;
+
+background:
+rgba(255,255,255,.1);
+
+border-radius:50px;
+
+overflow:hidden;
+
+}
+
+.skill-fill{
+
+height:100%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+font-size:.8rem;
+
+font-weight:600;
+
+}
+
+.html{
+width:85%;
+background:#ef4444;
+}
+
+.css{
+width:80%;
+background:#3b82f6;
+}
+
+.bootstrap{
+width:75%;
+background:#9333ea;
+}
+
+.figma{
+width:65%;
+background:#22c55e;
+}
+
+.ibis{
+width:70%;
+background:#f59e0b;
+}
+
+/* ==========================
+HOBBY SLIDER
+========================== */
+
+.hobby-slider{
+
+position:relative;
+
+height:120px;
+
+overflow:hidden;
+
+}
+
+.slide{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:2rem;
+
+font-weight:700;
+
+opacity:0;
+
+animation:
+hobbySlide 20s infinite;
+
+}
+
+.slide:nth-child(1){
+animation-delay:0s;
+}
+
+.slide:nth-child(2){
+animation-delay:4s;
+}
+
+.slide:nth-child(3){
+animation-delay:8s;
+}
+
+.slide:nth-child(4){
+animation-delay:12s;
+}
+
+.slide:nth-child(5){
+animation-delay:16s;
+}
+
+@keyframes hobbySlide{
+
+0%{
+    opacity:0;
+    transform:translateX(100%);
+}
+
+10%{
+    opacity:1;
+    transform:translateX(0);
+}
+
+20%{
+    opacity:1;
+}
+
+30%{
+    opacity:0;
+    transform:translateX(-100%);
+}
+
+100%{
+    opacity:0;
+}
+
+}
+
+/* ==========================
+GALERI
+========================== */
+
+.gallery img{
+
+width:100%;
+
+border-radius:20px;
+
+transition:.4s;
+
+}
+
+.gallery img:hover{
+
+transform:
+scale(1.08);
+
+}
+
+/* ==========================
+REVEAL ANIMATION
+========================== */
+
+.reveal{
+
+opacity:0;
+
+transform:
+translateY(50px);
+
+transition:.8s;
+
+}
+
+.reveal.active{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+/* ==========================
+SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-track{
+background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+background:#38bdf8;
+border-radius:20px;
+}
+
+/* ==========================
+MOBILE
+========================== */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2rem;
+}
+
+.profile-img{
+    width:220px;
+    margin-bottom:25px;
+}
+
+.slide{
+    font-size:1.4rem;
+}
+
+}
+
+.cursor-glow{
+
+position:fixed;
+
+width:30px;
+height:30px;
+
+border-radius:50%;
+
+background:
+rgba(56,189,248,.5);
+
+pointer-events:none;
+
+filter:blur(12px);
+
+transform:
+translate(-50%,-50%);
+
+z-index:9999;
+
+}
+
+#particleCanvas{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+z-index:-2;
+
+}
